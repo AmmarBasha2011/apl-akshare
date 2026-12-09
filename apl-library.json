@@ -1,20 +1,20 @@
 {
-  "name": "akshare",
-  "package": "akshare",
-  "version": "1.0.0",
-  "title": "مكتبة akshare — مكتبة akshare للغة APL للغة APL",
-  "description": "مكتبة akshare للغة APL. كلمات عربية للغة APL تلف حزمة akshare.",
-  "entry": "akshare_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "akshare"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "akshare"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-akshare"
+ "name": "akshare",
+ "package": "akshare",
+ "version": "1.0.0",
+ "title": "مكتبة akshare للغة APL",
+ "description": "مكتبة akshare للغة APL. كلمات عربية للغة APL تلف حزمة akshare.",
+ "entry": "akshare_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "akshare"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "akshare"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-akshare"
 }
