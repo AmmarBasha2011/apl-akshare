@@ -3,7 +3,7 @@
  "package": "akshare",
  "version": "1.0.0",
  "title": "مكتبة akshare للغة APL",
- "description": "مكتبة akshare للغة APL. كلمات عربية للغة APL تلف حزمة akshare.",
+ "description": "جلب البيانات المالية بأسماء عربية: بيانات البنوك والغرامات والمؤشرات من مصادر متعددة.",
  "entry": "akshare_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
